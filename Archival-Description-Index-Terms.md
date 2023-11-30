@@ -5,13 +5,13 @@ Used in the AIS to index fonds, accessions, research inquiries, and research pro
 ## Terms
 
 Activism and social justice
-> NT Activism and social justice – Downtown Eastside
-> NT Activism and social justice – Economic
-> NT Activism and social justice – Environment
-> NT Activism and social justice – Protests and demonstrations
-> NT Activism and social justice – Women's movement
-> RT Labour – Strikes
-> RT Labour – Unions
+- NT Activism and social justice – Downtown Eastside
+- NT Activism and social justice – Economic
+- NT Activism and social justice – Environment
+- NT Activism and social justice – Protests and demonstrations
+- NT Activism and social justice – Women's movement
+- RT Labour – Strikes
+- RT Labour – Unions
 
 Architecture
  > NT Architecture – Construction
