@@ -1,8 +1,8 @@
 This page documents recent changes and additions to the Taxonomies site.
 
-### Nov 2023
-All documentation moved from repository pages to the [[Wiki section of the site|Home]].
+### December 2023
+Taxonomies moved to the [[Wiki section of the site|Home]]. Previously taxonomies were generated from the AIS as pdfs for download from the GitHub site; now they are generated as markdown files from the AIS.
 
 ```
-Last updated: Nov 30, 2023
+Last updated: Dec 1, 2023
 ```
