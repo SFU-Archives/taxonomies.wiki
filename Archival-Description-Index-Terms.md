@@ -211,6 +211,4 @@ Women
 
 Writers (USE Arts and culture – Authors)
 
-```
-Last updated: Feb 24, 2021
-```
+`Last updated: Feb 24, 2021`
