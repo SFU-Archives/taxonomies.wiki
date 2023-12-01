@@ -139,6 +139,4 @@ Writing or graphic 2-dimensional medium
 - NT Writing or graphic 2-dimensional medium – Parchment
 - NT Writing or graphic 2-dimensional medium – Poster board
 
-```
-Last updated: Feb 24, 2021
-```
+`Last updated: Feb 24, 2021`

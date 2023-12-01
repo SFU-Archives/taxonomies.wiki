@@ -49,6 +49,4 @@ Records management
 - NT Records management – Vital records protection
 - NT Records management – Digital readiness
 
-```
-Last updated: Feb 24, 2021
-```
+`Last updated: Feb 24, 2021`

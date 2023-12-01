@@ -153,6 +153,4 @@ Textual records
 - NT Textual records – Transcript
 - NT Textual records – Yearbook
 
-```
-Last updated: Feb 24, 2021
-```
+`Last updated: Feb 24, 2021`

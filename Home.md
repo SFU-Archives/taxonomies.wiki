@@ -14,9 +14,7 @@ Terms for describing the physical supports or carriers of archival records; and 
 - [[Carrier Types]]
 - [[Content Types]]
 
-```
-Last revised: Nov 30, 2023
-```
+`Last revised: Nov 30, 2023`
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
